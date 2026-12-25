@@ -23,5 +23,7 @@ print("""
 
 # YOUR TURN
 # 1. Print your own name and your favourite food on one line.
+print("Jesse Pappadam")
+
 # 2. Print the words a, b, c separated by " -> ".
 # 3. Delete a closing quote, run the file, and read the error message.
