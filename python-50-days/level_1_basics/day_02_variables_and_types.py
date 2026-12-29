@@ -26,5 +26,13 @@ print(int(text_number) + 5)     # adds numbers: 15
 
 # YOUR TURN
 # 1. Create variables for your city and its temperature, then print a sentence.
+city="THRISSUR"
+temp=37
+print(f"temperature in {city} is {temp} degree celcius")
 # 2. Convert "3.14" to a float and multiply it by 2.
+pi="3.14"
+pi=float(pi)
+result=pi*2
+print(result)
 # 3. What happens if you run int("hello")? Try it and read the error.
+print(int("hello"))
