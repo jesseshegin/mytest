@@ -26,4 +26,6 @@ print("""
 print("Jesse Pappadam")
 
 # 2. Print the words a, b, c separated by " -> ".
+print("a","b","c",sep=" -> ")
 # 3. Delete a closing quote, run the file, and read the error message.
+print("""i deleted a closing quote"")
