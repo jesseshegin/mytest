@@ -27,7 +27,7 @@ Days 5, 7 and 20 ask you to type something. Day 40 needs a command, shown at the
 ## Level 1: Basics (0-20%)
 
 - [x] Day 1: [Hello, World!](level_1_basics/day_01_hello_world.py)
-- [ ] Day 2: [Variables and types](level_1_basics/day_02_variables_and_types.py)
+- [x] Day 2: [Variables and types](level_1_basics/day_02_variables_and_types.py)
 - [ ] Day 3: [Numbers and math](level_1_basics/day_03_numbers_and_math.py)
 - [ ] Day 4: [Strings](level_1_basics/day_04_strings.py)
 - [ ] Day 5: [User input](level_1_basics/day_05_user_input.py)
