@@ -34,5 +34,13 @@ print(f"{minutes} minutes = {minutes // 60} h {minutes % 60} min")
 
 # YOUR TURN
 # 1. Convert 30 degrees Celsius to Fahrenheit: F = C * 9 / 5 + 32.
+c=30
+f=c*9/5+32
+print(f"{c} degree celcius is {f} farenheit")
 # 2. Work out the area of a circle with radius 7 (use 3.14159).
+r=7
+a=3.14159*r**2
+print(f"raidus of circle = {a:.2f}")
 # 3. Convert 10000 seconds to hours, minutes and seconds.
+seconds = 10000
+print(f"{seconds} seconds = {seconds //(60*60)} h {seconds%3600//60} min {seconds%60} secs")

@@ -35,4 +35,4 @@ pi=float(pi)
 result=pi*2
 print(result)
 # 3. What happens if you run int("hello")? Try it and read the error.
-print(int("hello"))
+#print(int("hello")) gives ValueError: invalid literal for int() with base 10: 'hello'
