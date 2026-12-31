@@ -31,5 +31,9 @@ print(f"Is {word} a palindrome? {cleaned == cleaned[::-1]}")
 
 # YOUR TURN
 # 1. Print the last three characters of your name.
+name="Jesse Shegin"
+print(name[9:])
 # 2. Count the letter "a" in "banana" (hint: the count method).
+print('The number of times letter "a" occurs in "banana" is',"banana".count("a"))
 # 3. Turn "john smith" into "John Smith" with one method.
+print("john smith".title())
