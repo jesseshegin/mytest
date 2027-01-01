@@ -30,7 +30,7 @@ Days 5, 7 and 20 ask you to type something. Day 40 needs a command, shown at the
 - [x] Day 2: [Variables and types](level_1_basics/day_02_variables_and_types.py)
 - [x] Day 3: [Numbers and math](level_1_basics/day_03_numbers_and_math.py)
 - [x] Day 4: [Strings](level_1_basics/day_04_strings.py)
-- [ ] Day 5: [User input](level_1_basics/day_05_user_input.py)
+- [x] Day 5: [User input](level_1_basics/day_05_user_input.py)
 - [ ] Day 6: [Making decisions](level_1_basics/day_06_if_else.py)
 - [ ] Day 7: [While loops](level_1_basics/day_07_while_loops.py)
 - [ ] Day 8: [For loops](level_1_basics/day_08_for_loops.py)
