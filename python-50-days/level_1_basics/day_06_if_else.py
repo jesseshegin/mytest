@@ -40,5 +40,24 @@ print(f"{number} is {kind}")
 
 # YOUR TURN
 # 1. Print whether a number is positive, negative or zero.
+n=int(input("Enter a number: "))
+if n>0:
+    print("positive")
+elif n<0:
+    print("negative")
+else:
+    print("zero")
 # 2. Print the largest of three numbers without using max().
+n1=int(input("Enter the first number: "))
+n2=int(input("Enter the second number: "))
+n3=int(input("Enter the third number: "))
+if n1>=n2 and n1>=n3:
+    print(f"{n1} is the largest")
+elif n2>=n1 and n2>=n3:
+    print(f"{n2} is the largest")
+else:
+    print(f"{n3} is the largest")  
 # 3. Check the years 1900 and 2000. Why are the answers different?
+n=int(input("Enter a year: "))
+y_n=(n%4==0 and n%100!=0) or n % 400==0
+print(f"{n} leap year? {y_n}")
